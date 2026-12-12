@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLDEA Hackathon 2026 Registration</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #141e46, #3b4cca, #8e44ad);
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+/* Main Card */
+.card {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #263b80;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.note {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 600;
+    color: #333;
+    margin: 17px 0 7px;
+    font-size: 14px;
+}
+
+/* Input Fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #d5d9e5;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #f9faff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #536dfe;
+    background: white;
+    box-shadow: 0 0 8px rgba(83,109,254,0.2);
+}
+
+/* Radio Buttons */
+.radio-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.radio-row label {
+    display: inline;
+    font-weight: normal;
+    margin: 0;
+}
+
+.radio-row input {
+    width: auto;
+    accent-color: #536dfe;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Submit Button */
+button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: linear-gradient(135deg, #1a3d7c, #536dfe);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #142d60, #3949ab);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(26,61,124,0.3);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Success Section */
+#done {
+    display: none;
+    text-align: center;
+    padding: 20px 0;
+}
+
+#done h1 {
+    color: #28a745;
+    font-size: 25px;
+}
+
+#done p {
+    color: #666;
+    margin: 15px 0;
+}
+
+#done pre {
+    text-align: left;
+    background: #f1f5f9;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 13px;
+    color: #333;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .card {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<form id="form">
+
+<h1>🚀 BLDEA Hackathon 2026</h1>
+
+<div class="note">
+Registration Form | AI Workshop Demo
+<br>
+Fill in your details to register.
+</div>
+
+<label for="full_name">Full Name</label>
+<input id="full_name" name="full_name" type="text" placeholder="Enter your full name" required>
+
+<label for="usn">USN</label>
+<input id="usn" name="usn" type="text" placeholder="e.g. 2BL22CS045">
+
+<label for="email">Email</label>
+<input id="email" name="email" type="email" placeholder="Enter your email">
+
+<label for="phone">Phone</label>
+<input id="phone" name="phone" type="tel" placeholder="Enter your phone number">
+
+<label for="branch">Branch</label>
+<select id="branch" name="branch">
+    <option value="">-- Select Branch --</option>
+    <option>CSE</option>
+    <option>ISE</option>
+    <option>AI&ML</option>
+    <option>ECE</option>
+    <option>EEE</option>
+    <option>Mechanical</option>
+    <option>Civil</option>
+</select>
+
+<label for="year">Year of Study</label>
+<select id="year" name="year">
+    <option value="">-- Select Year --</option>
+    <option>1st year</option>
+    <option>2nd year</option>
+    <option>3rd year</option>
+    <option>4th year</option>
+</select>
+
+<label>Food Preference</label>
+<div class="radio-row">
+    <input type="radio" id="food_veg" name="food" value="Veg">
+    <label for="food_veg">Veg</label>
+
+    <input type="radio" id="food_nonveg" name="food" value="Non-veg">
+    <label for="food_nonveg">Non-veg</label>
+</div>
+
+<label for="team_name">Team Name</label>
+<input id="team_name" name="team_name" type="text" placeholder="Enter your team name">
+
+<label for="idea">Project Idea (1–2 lines)</label>
+<textarea id="idea" name="idea" rows="3" placeholder="Describe your project idea..."></textarea>
+
+<button type="submit" id="submitBtn">
+    Submit Registration →
+</button>
+
+</form>
+
+<div id="done">
+    <h1>✅ Registration Received!</h1>
+    <p>Your demo registration was successful.</p>
+    <pre id="summary"></pre>
+</div>
+
+</div>
+
+<script>
+document.getElementById("form").addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const data = Object.fromEntries(new FormData(event.target));
+
+    document.getElementById("summary").textContent =
+        JSON.stringify(data, null, 2);
+
+    event.target.style.display = "none";
+    document.getElementById("done").style.display = "block";
+});
+</script>
+
+</body>
+</html>
